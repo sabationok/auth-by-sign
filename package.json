@@ -1,0 +1,43 @@
+{
+  "name": "auth-by-sign",
+  "version": "0.1.0",
+  "description": "[lib \u00b7 package] Owner password sign-in by signature: the password never leaves the browser, only an HMAC proof of a one-time server challenge. Zero deps, WebCrypto (browser, Node, Next, Nest).",
+  "type": "module",
+  "main": "./dist/cjs/index.js",
+  "module": "./dist/esm/index.js",
+  "types": "./dist/esm/index.d.ts",
+  "exports": {
+    ".": {
+      "import": {
+        "types": "./dist/esm/index.d.ts",
+        "default": "./dist/esm/index.js"
+      },
+      "require": {
+        "types": "./dist/cjs/index.d.ts",
+        "default": "./dist/cjs/index.js"
+      }
+    },
+    "./vectors.json": "./test/vectors.json"
+  },
+  "sideEffects": false,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "rm -rf dist && tsc -p tsconfig.esm.json && tsc -p tsconfig.cjs.json && echo '{\"type\":\"commonjs\"}' > dist/cjs/package.json",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "devDependencies": {
+    "typescript": "~5.9.3"
+  },
+  "files": [
+    "dist",
+    "test/vectors.json"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sabationok/auth-by-sign.git"
+  },
+  "license": "MIT"
+}

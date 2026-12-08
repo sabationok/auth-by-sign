@@ -1,0 +1,20 @@
+{
+  "note": "Fixed vectors for every implementation of the auth-by-sign v1 protocol. A port must produce exactly these values.",
+  "v1": [
+    {
+      "password": "correct horse battery staple",
+      "salt": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
+      "iterations": 600000,
+      "root": "LP_tjTDU7pRhUUmgcpnKlos99xRSTsjlh6dsVkcmw84",
+      "challenge": {
+        "id": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+        "nonce": "AgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgI",
+        "server": "hub",
+        "purpose": "admin.signin",
+        "expiresAt": 4102444800000,
+        "kdf": { "alg": "PBKDF2-SHA256", "iterations": 600000, "salt": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE" }
+      },
+      "proof": "v1.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.Kxri00hFkyMoj52TzGle6bGe04Mv-ySZ4d_QbDST8jk"
+    }
+  ]
+}
