@@ -16,5 +16,5 @@ var __exportStar = (this && this.__exportStar) || function(m, exports) {
 Object.defineProperty(exports, "__esModule", { value: true });
 __exportStar(require("./base64url.js"), exports);
 __exportStar(require("./types.js"), exports);
-__exportStar(require("./kdf.js"), exports);
+__exportStar(require("./keys.js"), exports);
 __exportStar(require("./proof.js"), exports);

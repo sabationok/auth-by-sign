@@ -1,20 +1,22 @@
 {
-  "note": "Fixed vectors for every implementation of the auth-by-sign v1 protocol. A port must produce exactly these values.",
+  "note": "Fixed vectors for every implementation of the auth-by-sign v1 protocol. A port must produce exactly these values. Never edit an entry; only add.",
   "v1": [
     {
       "password": "correct horse battery staple",
       "salt": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE",
       "iterations": 600000,
       "root": "LP_tjTDU7pRhUUmgcpnKlos99xRSTsjlh6dsVkcmw84",
+      "publicKey": "YGwY1sXrGckoPltwvBiMeXg28qsHc2yuinBLpgVx_CU",
       "challenge": {
         "id": "AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
         "nonce": "AgICAgICAgICAgICAgICAgICAgICAgICAgICAgICAgI",
         "server": "hub",
-        "purpose": "admin.signin",
+        "purpose": "signin",
+        "subject": "owner@example.com",
         "expiresAt": 4102444800000,
         "kdf": { "alg": "PBKDF2-SHA256", "iterations": 600000, "salt": "AQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQEBAQE" }
       },
-      "proof": "v1.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.Kxri00hFkyMoj52TzGle6bGe04Mv-ySZ4d_QbDST8jk"
+      "proof": "v1.AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA.xAOJzu4vSDgWfBYc1t1j0jWKPCc8o0gdA9OfxYwDyXSVGrDdrYeCG2NsbVUVIFWvtPJNnF2edN9uFHY8WTPwBA"
     }
   ]
 }

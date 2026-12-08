@@ -1,6 +1,6 @@
 {
   "name": "auth-by-sign",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "[lib \u00b7 package] Owner password sign-in by signature: the password never leaves the browser, only an HMAC proof of a one-time server challenge. Zero deps, WebCrypto (browser, Node, Next, Nest).",
   "type": "module",
   "main": "./dist/cjs/index.js",
